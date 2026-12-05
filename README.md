@@ -4,6 +4,8 @@
 - Lightweight, no lag or delay
 - Easy clipping
 - Everything is local; run Lens anytime
+- Great for gaming on all software
+- Designed for Chromebooks
   
 
 **How to install Lens Screen Recorder as a Chrome app**
