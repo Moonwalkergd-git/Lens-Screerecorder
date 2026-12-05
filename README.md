@@ -9,11 +9,10 @@
 **How to install Lens Screen Recorder as a Chrome app**
 
 1. Go to: moonwalkergd-git.github.io/Lens-Screerecorder-/
-2. Go to "Cast, save, share" in the three-dot menu in the Chrome browser.
-3. Click "Install page as app
+2. In the URL bar, click "Install"
 
 **How to install and use Lens Screen Recorder Offline**
-1. Go to the github repo
+1. Go to the GitHub repo: https://github.com/Moonwalkergd-git/Lens-Screerecorder-
 2. Install the Lens-offline.html
 3. Run it in the browser offline!!
 
