@@ -12,11 +12,40 @@
 <style>
 :root{color-scheme:dark;--bg:#09111f;--panel:#111e31;--panel2:#172840;--ink:#edf4ff;--muted:#9aabc2;--line:#2b405d;--red:#ef5350;--blue:#79aaff;--green:#43d6a1;--shadow:0 16px 45px #0005}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#1a3151 0,transparent 42%),var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}main{width:min(1260px,100%);margin:auto;padding:22px 16px 42px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px}header{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#ef5350,#f59e0b);display:grid;place-items:center;font-size:22px;box-shadow:0 8px 24px #ef535033}h1{font-size:21px;margin:0;letter-spacing:-.5px}.sub{margin:2px 0 0;color:var(--muted);font-size:12px}.privacy{font-size:12px;color:#a8f0d4;border:1px solid #24634f;background:#12372d;padding:6px 10px;border-radius:99px}.panel{background:linear-gradient(180deg,#152238,#111b2b);border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:var(--shadow)}.screen{position:relative;aspect-ratio:16/9;background:#03070d;border:1px solid #26364c;border-radius:11px;overflow:hidden}.screen video{width:100%;height:100%;object-fit:contain;display:block}.placeholder{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--muted);padding:20px}.placeholder strong{font-size:15px;color:var(--ink)}.pill{position:absolute;top:12px;left:12px;display:none;align-items:center;gap:8px;padding:5px 10px;border-radius:99px;background:#080d16dd;font-size:12px;font-variant-numeric:tabular-nums}.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #ef444422}.paused .dot{background:#fbbf24;box-shadow:none}.countdown{position:absolute;inset:0;display:none;place-items:center;background:#0009;font-size:100px;font-weight:800}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}.btn{border:1px solid var(--line);border-radius:8px;padding:9px 13px;background:#1a2940;color:var(--ink);font:inherit;font-weight:650;cursor:pointer}.btn:hover:not(:disabled){filter:brightness(1.15)}.btn:disabled{opacity:.4;cursor:not-allowed}.primary{background:var(--red);border-color:var(--red);color:white}.blue{background:#244a7c;border-color:#3566a4}.green{background:#155b48;border-color:#247b62}.stats{margin-left:auto;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}.status{min-height:20px;color:#fca5a5;font-size:12px;margin-top:8px}.side h2,.clips h2{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:#c2d2e8;margin:0 0 10px}.side h2:not(:first-child){margin-top:17px}.mode{display:grid;grid-template-columns:1fr 1fr;background:#0d1727;padding:4px;border:1px solid var(--line);border-radius:9px}.mode button{border:0;background:transparent;color:var(--muted);padding:8px;border-radius:6px;font:inherit;cursor:pointer}.mode button[aria-pressed=true]{background:#304766;color:white}.field{margin-top:10px}.field label,.small-label{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}.field select,.field input[type=text],.field input[type=number]{width:100%;padding:8px 9px;background:#0d1727;color:var(--ink);border:1px solid var(--line);border-radius:8px;font:inherit}.checks{display:grid;gap:8px;margin-top:8px}.check{display:flex;align-items:center;gap:8px;color:#d9e5f4;font-size:13px}.check input{accent-color:var(--red)}.range-row{display:grid;grid-template-columns:1fr 42px;gap:9px;align-items:center;margin-top:9px}.range-row input{width:100%;accent-color:var(--blue)}.range-row output{font-size:11px;color:var(--muted);text-align:right}.hint{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0 0}.kbd{font:11px ui-monospace,monospace;background:#0b1422;border:1px solid var(--line);border-radius:4px;padding:2px 5px;color:#dce8f8}.hidden{display:none!important}.clips{grid-column:1/-1}.clip-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.clip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:12px}.clip{background:#0d1727;border:1px solid var(--line);border-radius:10px;padding:9px;min-width:0}.clip video{width:100%;background:#000;border-radius:7px;aspect-ratio:16/9}.clip-title{display:flex;align-items:center;gap:6px;margin:7px 0 3px}.clip-title input{min-width:0;flex:1;background:#111e31;border:1px solid #2b3d58;color:var(--ink);border-radius:5px;padding:5px 7px;font:12px system-ui}.clip-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px}.clip-foot a{color:#b8d3ff;font-weight:700;text-decoration:none}.clip-foot button{background:transparent;border:1px solid var(--line);border-radius:6px;color:var(--muted);padding:3px 7px;cursor:pointer}.timeline{height:5px;background:#23344d;border-radius:9px;overflow:hidden;margin:7px 0}.timeline span{display:block;height:100%;background:linear-gradient(90deg,#6da5ff,#43d6a1);width:0}.empty{color:var(--muted);font-size:12px;padding:4px 0}.key-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.key-grid input{width:100%;background:#0d1727;border:1px solid var(--line);border-radius:7px;padding:7px;color:var(--ink);text-transform:uppercase}.key-grid small{display:block;color:var(--muted);font-size:10px;margin-bottom:3px}.footnote{grid-column:1/-1;color:var(--muted);font-size:11px;text-align:center;padding:0 12px}#installBtn[hidden]{display:none}
+
+:root{--panel-alpha:1;--ui-radius:15px}
+.panel{border-radius:var(--ui-radius)}
+.btn,.field select,.field input[type=text],.field input[type=number],.key-grid input{border-radius:calc(var(--ui-radius)*.55)}
+body[data-corners="sharp"]{--ui-radius:3px}
+body[data-corners="pill"]{--ui-radius:24px}
+body[data-density="compact"] main{gap:10px;padding-top:14px}
+body[data-density="compact"] .panel{padding:10px}
+body[data-font="inter"]{font-family:Inter,Arial,sans-serif}
+body[data-font="mono"]{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+body.theme-custom .panel{background:color-mix(in srgb,var(--panel) calc(var(--panel-alpha)*100%),transparent);border-color:var(--line)}
+
+body.theme-custom{background:radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--red) 18%,transparent) 0,transparent 42%),var(--bg);color:var(--ink)}
+body.theme-custom .field select,body.theme-custom .field input[type=text],body.theme-custom .field input[type=number],body.theme-custom .key-grid input,body.theme-custom .mode,body.theme-custom .clip,body.theme-custom .theme-grid label{background:color-mix(in srgb,var(--panel) 82%,var(--bg));color:var(--ink);border-color:var(--line)}
+body.theme-custom .btn{color:var(--ink);border-color:var(--line)}
+body.theme-custom .primary{background:var(--red);border-color:var(--red);color:#fff}
+body.theme-custom .side h2,body.theme-custom .clips h2{color:var(--ink)}
+
+body.theme-custom .side h2,body.theme-custom .clips h2{color:var(--ink)}
+.theme-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.theme-grid label{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px;background:#0d1727;border:1px solid var(--line);padding:7px;border-radius:8px}
+.theme-grid input[type=color]{width:34px;height:27px;padding:0;border:0;background:transparent;cursor:pointer}
+.game-hud{position:absolute;right:12px;top:12px;z-index:4;pointer-events:none;min-width:150px;padding:9px 10px;border:1px solid #ffffff35;border-radius:10px;background:#080d16c9;color:#fff;backdrop-filter:blur(8px);font:11px/1.3 system-ui,sans-serif;box-shadow:0 8px 24px #0006}
+.game-hud-head{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;color:#dce8ff;font-weight:800;letter-spacing:.06em}
+.game-keys{display:grid;justify-items:center;gap:4px}
+.game-keys kbd{display:inline-grid;place-items:center;min-width:25px;height:23px;padding:0 6px;border:1px solid #ffffff45;border-radius:5px;background:#ffffff18;color:#fff;font:700 10px ui-monospace,monospace}
+.game-keys kbd.active{background:var(--red);border-color:var(--red);color:#fff}
+.game-extra{display:flex;gap:4px;margin-top:3px}
+
 @media(max-width:900px){main{grid-template-columns:1fr;padding:14px 10px 28px}.side{grid-row:auto}.clips,.footnote{grid-column:1}.privacy{display:none}.stats{width:100%;margin:3px 0 0}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style></head>
 <body><main>
 <header><div class="brand"><div class="logo">◉</div><div><h1>Lens <span style="color:#91a9c9;font-weight:500">Plus 2</span></h1><p class="sub">Screen recorder · replay buffer · clip organizer</p></div></div><div style="display:flex;align-items:center;gap:9px;flex-wrap:wrap;justify-content:flex-end"><button class="btn blue" id="installBtn" hidden>Install app</button><div class="privacy">● Local-only · Nothing uploaded</div></div></header>
-<section class="panel stage"><div class="screen" id="screen"><video id="preview" muted playsinline></video><div class="placeholder" id="placeholder"><div><strong>Ready when you are</strong><br>Choose a mode, then share a screen, window, or tab.</div></div><div class="pill" id="pill"><span class="dot"></span><span id="timer">00:00</span><span id="pillMode">RECORDING</span></div><div class="countdown" id="countdown"></div></div>
+<section class="panel stage"><div class="screen" id="screen"><video id="preview" muted playsinline></video><div class="placeholder" id="placeholder"><div><strong>Ready when you are</strong><br>Choose a mode, then share a screen, window, or tab.</div></div><div class="pill" id="pill"><span class="dot"></span><span id="timer">00:00</span><span id="pillMode">RECORDING</span></div><div class="countdown" id="countdown"></div><div class="game-hud hidden" id="gameHud"><div class="game-hud-head"><span id="gameHudName">GAMING</span><span id="gameHudLabel">LIVE GAMEPLAY</span></div><div class="game-keys"><kbd data-gamekey="W">W</kbd><div><kbd data-gamekey="A">A</kbd><kbd data-gamekey="S">S</kbd><kbd data-gamekey="D">D</kbd></div><div class="game-extra"><kbd data-gamekey="SPACE">SPACE</kbd><kbd data-gamekey="ARROWUP">↑</kbd><kbd data-gamekey="ARROWDOWN">↓</kbd></div></div></div></div>
 <div class="toolbar"><button class="btn primary" id="startBtn">Start recording</button><button class="btn" id="pauseBtn" disabled>Pause</button><button class="btn blue" id="saveBtn" disabled>Save last replay</button><button class="btn green" id="markBtn" disabled>Mark clip</button><span class="stats" id="stats"></span></div><div class="status" id="status" role="status" aria-live="polite"></div></section>
 <aside class="panel side"><h2>Capture mode</h2><div class="mode"><button id="recordMode" aria-pressed="true">Record</button><button id="replayMode" aria-pressed="false">Instant replay</button></div>
 <div id="replaySettings" class="field hidden"><label for="replayLength">Replay window</label><select id="replayLength"><option value="15">Last 15 seconds</option><option value="30" selected>Last 30 seconds</option><option value="60">Last 60 seconds</option><option value="120">Last 2 minutes</option></select><p class="hint">Replay is stored in short, independently playable segments. Saved replay may include up to one segment beyond the selected window.</p></div>
@@ -24,7 +53,27 @@
 <h2>Audio mixer</h2><div class="checks"><label class="check"><input type="checkbox" id="systemAudio" checked> Capture tab/system audio</label><label class="check"><input type="checkbox" id="microphone"> Capture microphone</label></div><div class="field"><span class="small-label">System / tab volume</span><div class="range-row"><input id="systemGain" type="range" min="0" max="200" value="100"><output id="systemGainOut">100%</output></div></div><div class="field"><span class="small-label">Microphone volume</span><div class="range-row"><input id="micGain" type="range" min="0" max="200" value="100"><output id="micGainOut">100%</output></div></div>
 <div class="checks"><label class="check"><input type="checkbox" id="countdownEnabled" checked> 3-second countdown</label><label class="check"><input type="checkbox" id="autoSave" checked> Auto-save recording every 10 minutes</label><label class="check"><input type="checkbox" id="autoReplaySave" checked> Auto-save replay when stopped</label></div>
 <h2>Clip naming</h2><div class="field"><label for="namePrefix">Filename prefix</label><input id="namePrefix" type="text" maxlength="32" value="lens-clip" placeholder="e.g. gd-session"></div>
-<h2>Save location</h2><div class="field"><button class="btn blue" id="chooseFolderBtn" type="button">Choose recordings folder</button><p class="hint" id="folderStatus" aria-live="polite">Using browser downloads until a folder is selected.</p></div><h2>Custom shortcuts</h2><div class="key-grid"><label><small>Record / stop</small><input id="keyRecord" maxlength="1" value="R"></label><label><small>Pause / resume</small><input id="keyPause" maxlength="1" value="P"></label><label><small>Save replay</small><input id="keySave" maxlength="1" value="C"></label><label><small>Mark / save</small><input id="keyMark" maxlength="1" value="M"></label></div><p class="hint">Shortcuts: <span class="kbd">Alt</span> + chosen key while this page is focused. In Record mode, Mark closes and downloads the current recording segment. In Replay mode, it saves the replay buffer.</p>
+<h2>Save location</h2><div class="field"><button class="btn blue" id="chooseFolderBtn" type="button">Choose recordings folder</button><p class="hint" id="folderStatus" aria-live="polite">Using browser downloads until a folder is selected.</p></div><h2>Theme studio</h2>
+<div class="field"><label for="themePreset">Theme preset</label><select id="themePreset"><option value="dark">Lens Dark</option><option value="light">Lens Light</option><option value="graphite">Graphite</option><option value="custom">Custom</option></select></div>
+<div class="theme-grid">
+<label>Accent <input id="themeAccent" type="color" value="#ef5350"></label>
+<label>Background <input id="themeBg" type="color" value="#09111f"></label>
+<label>Panels <input id="themePanel" type="color" value="#111e31"></label>
+<label>Text <input id="themeText" type="color" value="#edf4ff"></label>
+</div>
+<div class="field"><span class="small-label">Panel transparency</span><div class="range-row"><input id="themeTransparency" type="range" min="55" max="100" value="100"><output id="themeTransparencyOut">100%</output></div></div>
+<div class="field"><label for="themeCorners">Corner format</label><select id="themeCorners"><option value="rounded">Rounded</option><option value="sharp">Sharp</option><option value="pill">Extra rounded</option></select></div>
+<div class="field"><label for="themeDensity">Layout spacing</label><select id="themeDensity"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></div>
+<div class="field"><label for="themeFont">Font</label><select id="themeFont"><option value="system">System</option><option value="inter">Inter / Arial</option><option value="mono">Monospace</option></select></div>
+<div class="toolbar"><button class="btn blue" id="saveThemeBtn" type="button">Save theme</button><button class="btn" id="resetThemeBtn" type="button">Reset</button></div>
+<p class="hint">Theme changes apply instantly and are saved on this device.</p>
+<h2>Gaming mode</h2>
+<div class="checks"><label class="check"><input type="checkbox" id="gameHudEnabled"> Show gaming HUD in Lens preview</label></div>
+<div class="field"><label for="gameName">Game / profile name</label><input id="gameName" type="text" maxlength="32" value="Gaming" placeholder="e.g. Geometry Dash"></div>
+<div class="field"><label for="gameOverlayText">Custom HUD text</label><input id="gameOverlayText" type="text" maxlength="48" value="LIVE GAMEPLAY" placeholder="Custom overlay text"></div>
+<div class="field"><label for="performancePreset">Capture preset</label><select id="performancePreset"><option value="balanced">Balanced · 1080p / 60 FPS</option><option value="smooth">Smooth · 720p / 60 FPS</option><option value="quality">Quality · 1440p / 60 FPS</option><option value="ultra">Ultra · 4K / 60 FPS</option><option value="light">Lightweight · 720p / 30 FPS</option></select></div>
+<p class="hint">The HUD shows key presses and your custom label over Lens's local preview. It is not burned into the recording. Capture presets change resolution, FPS, and bitrate.</p>
+<h2>Custom shortcuts</h2><div class="key-grid"><label><small>Record / stop</small><input id="keyRecord" maxlength="1" value="R"></label><label><small>Pause / resume</small><input id="keyPause" maxlength="1" value="P"></label><label><small>Save replay</small><input id="keySave" maxlength="1" value="C"></label><label><small>Mark / save</small><input id="keyMark" maxlength="1" value="M"></label></div><p class="hint">Shortcuts: <span class="kbd">Alt</span> + chosen key while this page is focused. In Record mode, Mark closes and downloads the current recording segment. In Replay mode, it saves the replay buffer.</p>
 <p class="hint">Chrome tip: choose a browser tab and enable <b>Share tab audio</b> in the picker. System audio availability depends on your operating system and browser.</p></aside>
 <section class="panel clips"><div class="clip-head"><h2 id="clipsHeading">Clip timeline</h2><button class="btn" id="clearClipsBtn">Clear all clips</button></div><div class="clip-grid" id="clips"><div class="empty" id="empty">Saved recordings will appear here, newest first.</div></div></section>
 <div class="footnote">Lens runs locally in your browser. Keep Lens open while recording. It can continue in a background tab; browser or device sleep may interrupt capture. Autosaves are separate playable files.</div>
@@ -102,6 +151,81 @@ function shortcut(id){const v=$(id).value.trim().toUpperCase();return v.length==
 $('replayLength').onchange=pruneReplay;$('clearClipsBtn').onclick=()=>{if(!confirm('Remove all clips from this page? Downloaded files will not be deleted.'))return;document.querySelectorAll('.clip video').forEach(v=>{const u=v.src;if(u.startsWith('blob:'))URL.revokeObjectURL(u);});$('clips').innerHTML='<div class="empty" id="empty">Saved recordings will appear here, newest first.</div>';};
 window.addEventListener('beforeunload',e=>{if(stream){e.preventDefault();e.returnValue='';}});
 if(!navigator.mediaDevices?.getDisplayMedia||!window.MediaRecorder){$('startBtn').disabled=true;say('This browser does not support screen recording. Try an up-to-date desktop Chrome.');}
+
+
+// Theme Studio: instant preview, local persistence, and resettable presets.
+const THEME_KEY='lens-theme-v1';
+const themeDefaults={preset:'dark',accent:'#ef5350',bg:'#09111f',panel:'#111e31',text:'#edf4ff',transparency:100,corners:'rounded',density:'comfortable',font:'system'};
+const themePresets={
+ dark:{...themeDefaults},
+ light:{preset:'light',accent:'#d94a48',bg:'#edf2f8',panel:'#ffffff',text:'#172338',transparency:100,corners:'rounded',density:'comfortable',font:'system'},
+ graphite:{preset:'graphite',accent:'#8b9cff',bg:'#15171c',panel:'#242830',text:'#f1f3f7',transparency:96,corners:'sharp',density:'compact',font:'inter'}
+};
+function setThemeControls(t){
+ $('themePreset').value=t.preset||'custom';$('themeAccent').value=t.accent;$('themeBg').value=t.bg;$('themePanel').value=t.panel;$('themeText').value=t.text;
+ $('themeTransparency').value=t.transparency;$('themeTransparencyOut').value=t.transparency+'%';
+ $('themeCorners').value=t.corners;$('themeDensity').value=t.density;$('themeFont').value=t.font;
+}
+function applyTheme(t){
+ const root=document.documentElement;
+ root.style.setProperty('--red',t.accent);root.style.setProperty('--blue',t.accent);
+ root.style.setProperty('--bg',t.bg);root.style.setProperty('--panel',t.panel);root.style.setProperty('--panel2',t.panel);root.style.setProperty('--ink',t.text);
+ root.style.setProperty('--panel-alpha',String(Number(t.transparency)/100));
+ const isLight=t.preset==='light';
+ root.style.setProperty('--muted',isLight?'#536277':'#9aabc2');
+ root.style.setProperty('--line',isLight?'#c5ceda':'#2b405d');
+ root.style.setProperty('--green',t.accent);
+ document.body.dataset.corners=t.corners;document.body.dataset.density=t.density;document.body.dataset.font=t.font;
+ document.body.classList.toggle('theme-custom',true);
+ const light=(t.preset==='light');
+ document.querySelector('meta[name="theme-color"]')?.setAttribute('content',t.bg);
+}
+function readThemeControls(){
+ return {preset:$('themePreset').value,accent:$('themeAccent').value,bg:$('themeBg').value,panel:$('themePanel').value,text:$('themeText').value,transparency:Number($('themeTransparency').value),corners:$('themeCorners').value,density:$('themeDensity').value,font:$('themeFont').value};
+}
+function persistTheme(){const t=readThemeControls();applyTheme(t);try{localStorage.setItem(THEME_KEY,JSON.stringify(t));}catch(e){}}
+function loadTheme(){
+ let t=themeDefaults;try{const saved=JSON.parse(localStorage.getItem(THEME_KEY)||'null');if(saved&&typeof saved==='object')t={...themeDefaults,...saved};}catch(e){}
+ setThemeControls(t);applyTheme(t);
+}
+loadTheme();
+['themeAccent','themeBg','themePanel','themeText','themeTransparency','themeCorners','themeDensity','themeFont'].forEach(id=>$(id).addEventListener('input',()=>{$('themePreset').value='custom';$('themeTransparencyOut').value=$('themeTransparency').value+'%';persistTheme();}));
+$('themePreset').addEventListener('change',()=>{const preset=themePresets[$('themePreset').value];if(preset){setThemeControls(preset);persistTheme();}else persistTheme();});
+$('saveThemeBtn').onclick=()=>{persistTheme();say('Theme saved on this device.');};
+$('resetThemeBtn').onclick=()=>{try{localStorage.removeItem(THEME_KEY);}catch(e){}setThemeControls(themeDefaults);applyTheme(themeDefaults);say('Theme reset to Lens Dark.');};
+
+// Gaming Mode: preview HUD and capture-quality presets.
+const GAME_KEY='lens-gaming-profile-v1';
+function loadGameProfile(){
+ try{const p=JSON.parse(localStorage.getItem(GAME_KEY)||'null');if(p){$('gameName').value=p.name||'Gaming';$('gameOverlayText').value=p.label||'LIVE GAMEPLAY';$('gameHudEnabled').checked=!!p.hud;}}
+ catch(e){}
+ updateGameHud();
+}
+function saveGameProfile(){
+ try{localStorage.setItem(GAME_KEY,JSON.stringify({name:$('gameName').value,label:$('gameOverlayText').value,hud:$('gameHudEnabled').checked}));}catch(e){}
+ updateGameHud();
+}
+function updateGameHud(){
+ $('gameHudName').textContent=($('gameName').value.trim()||'GAMING').toUpperCase();
+ $('gameHudLabel').textContent=$('gameOverlayText').value.trim()||'LIVE GAMEPLAY';
+ $('gameHud').classList.toggle('hidden',!$('gameHudEnabled').checked);
+}
+loadGameProfile();
+['gameName','gameOverlayText','gameHudEnabled'].forEach(id=>$(id).addEventListener('input',saveGameProfile));
+$('performancePreset').addEventListener('change',()=>{
+ const presets={balanced:{resolution:'1080',fps:'60',bitrate:'16'},smooth:{resolution:'720',fps:'60',bitrate:'8'},quality:{resolution:'1440',fps:'60',bitrate:'25'},ultra:{resolution:'2160',fps:'60',bitrate:'40'},light:{resolution:'720',fps:'30',bitrate:'4'}};
+ const p=presets[$('performancePreset').value];if(!p)return;
+ $('resolution').value=p.resolution;$('fps').value=p.fps;$('bitrate').value=p.bitrate;
+ say('Capture preset applied. It will be used next time you start recording.');
+});
+function showGameKey(key,active){
+ const aliases={ ' ':'SPACE','ARROWUP':'ARROWUP','ARROWDOWN':'ARROWDOWN','ARROWLEFT':'ARROWLEFT','ARROWRIGHT':'ARROWRIGHT' };
+ const normalized=aliases[key]||String(key).toUpperCase();
+ document.querySelectorAll('[data-gamekey]').forEach(el=>{if(el.dataset.gamekey===normalized)el.classList.toggle('active',active);});
+}
+window.addEventListener('keydown',e=>{showGameKey(e.key,true);});
+window.addEventListener('keyup',e=>{showGameKey(e.key,false);});
+window.addEventListener('blur',()=>document.querySelectorAll('[data-gamekey].active').forEach(el=>el.classList.remove('active')));
 
 // PWA installation support. Screen capture still uses Chrome's protected capture UI.
 let deferredInstallPrompt=null;
