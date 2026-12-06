@@ -1,8 +1,9 @@
+
 {
   "id": "./",
-  "name": "Lens Plus \u2014 Screen Recorder",
+  "name": "Lens Plus — Screen Recorder",
   "short_name": "Lens Plus",
-  "description": "Lens Plus \u2014 screen recorder, instant replay, customizable themes and gaming HUD.",
+  "description": "Lens Plus — lightweight screen recorder and instant replay.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -18,6 +19,12 @@
     "utilities"
   ],
   "icons": [
+    {
+      "src": "icons/lens-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
     {
       "src": "icon-192.png",
       "sizes": "192x192",
