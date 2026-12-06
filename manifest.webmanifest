@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Lens Plus \u2014 Screen Recorder",
   "short_name": "Lens Plus",
-  "description": "Screen recorder, instant replay and clip organizer.",
+  "description": "Lens Plus \u2014 screen recorder, instant replay, customizable themes and gaming HUD.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
